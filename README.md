@@ -98,6 +98,7 @@ Ladybird is an alpha-stage, independent browser engine (not a fork of Chromium/W
 - [ladybird-russian-addon](https://github.com/alien177122/ladybird-russian-addon) — Russian localization + ad blocking addon for Ladybird.
 - [ladybird-filter-lists](https://github.com/alien177122/ladybird-filter-lists) — CLI for managing filter lists (incl. Russian).
 
+- [Limes](https://tenlux.tech/limes/) — independent Android browser built on the Ladybird engine (unofficial, alpha, BSD-2-Clause; [source](https://github.com/TenLux-dev/ladybird-android)).
 - [SerenityOS](https://github.com/SerenityOS/serenity) — Ladybird originated here.
 - [Servo](https://github.com/servo/servo) — another independent browser engine (Rust).
 - [Lightpanda](https://github.com/lightpanda-io/browser) — headless browser for AI/automation.
